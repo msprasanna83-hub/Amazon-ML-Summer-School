@@ -65,7 +65,7 @@ This runs 5 conditional/loop exercises plus variable/data-type demonstrations an
 ## GitHub Publication Status
 
 - **Status:** Prepared locally (Git initialized). Not yet published to GitHub.
-- **Target Repository URL:** `https://github.com/<your-username>/Amazon-ML-Summer-School` *(update once published)*
+- **Target Repository URL:** `https://github.com/msprasanna83-hub/Amazon-ML-Summer-School` *(update status once published)*
 
 ## Academic Integrity Note
 
