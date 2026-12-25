@@ -38,9 +38,9 @@ Amazon-ML-Summer-School/
 - [x] Create beginner-friendly Python, logic, and data literacy baseline assessment
 - [x] Create runnable Week 1 Python exercises (`variables`, `data types`, `conditionals`, `loops`)
 - [x] Verify Python and Git environment locally
-- [ ] Student completes baseline assessment (`python assessment/baseline_assessment.py`)
-- [ ] Record genuine baseline scores in `baseline_results.md`
-- [ ] Publish repository to GitHub account and attach live repository URL + screenshots
+- [x] Student completed baseline assessment (`14/15 — 93.3%`, saved in `results/baseline_result.json`)
+- [x] Recorded genuine baseline scores in `baseline_results.md`
+- [ ] Sync local Week 1 files with existing GitHub repo `Amazon-ML-Summer-School` and attach live browser screenshot
 
 ## How to Run
 

@@ -2,76 +2,76 @@
 
 **Domain:** Domain 1 – AI & Data Intelligence  
 **Challenge:** #62 – ML Summer School 2026 (Amazon)  
+**Student Name:** Prasanna M S (`7376252AL187`)  
 **Week:** Week 1 (Days 1–5)  
-**Assessment Status:** `PENDING STUDENT COMPLETION` *(No scores fabricated)*  
-**Assessment Date:** `[YYYY-MM-DD]`
+**Assessment Status:** `COMPLETED` *(Genuine student responses evaluated by `assessment/baseline_assessment.py`)*  
+**Assessment Date:** `2026-12-25` (`2026-12-25T21:19:59`)  
+**Raw Result File:** `results/baseline_result.json`
 
 ---
 
 ## 1. Evaluation Methodology
 
-The baseline assessment evaluates **15 beginner-friendly questions (1 mark each, total = 15 marks)** across five core areas required for Week 1:
-
-| Section | Topic | Questions | Max Marks | How Evaluated |
-|---|---|---:|---:|---|
-| A | Python Programming Basics | Q1–Q3 | 3 | Exact multiple-choice / output prediction check |
-| B | Variables and Data Types | Q4–Q6 | 3 | Exact multiple-choice check on `int`, `float`, `str`, `bool`, `type()` |
-| C | Conditions and Loops | Q7–Q9 | 3 | Exact multiple-choice / trace check (`if/elif/else`, `for`, `while`) |
-| D | Logical Thinking | Q10–Q12 | 3 | Exact multiple-choice reasoning & algorithm tracing |
-| E | Basic Data Literacy & Datasets | Q13–Q15 | 3 | Exact multiple-choice check on rows, columns, CSV, missing values |
-| **Total** | | **15** | **15** | `baseline_assessment.py` auto-grades objectively |
+The baseline assessment evaluates **15 beginner-friendly questions (1 mark each, total = 15 marks)** across five core areas required for Week 1. Each question was answered directly by the student and graded objectively by `assessment/baseline_assessment.py` against the answer key.
 
 ### Score Interpretation Rubric
-- **13–15 (87%–100%):** Strong baseline readiness — ready to advance to Pandas/NumPy cleaning in Week 2.
-- **9–12 (60%–80%):** Moderate baseline readiness — solid basics with targeted topics to revise.
-- **5–8 (33%–53%):** Developing baseline — revise Python fundamentals, loops, and dataset concepts.
-- **0–4 (0%–27%):** Beginner baseline — start with structured daily Python and logic practice.
+- **13–15 (85%–100%):** Strong baseline readiness — ready to advance to Pandas/NumPy data cleaning in Week 2.
+- **9–12 (60%–84%):** Moderate baseline readiness — solid basics with targeted topics to revise.
+- **5–8 (33%–59%):** Developing baseline — revise Python fundamentals, loops, and dataset concepts.
+- **0–4 (0%–32%):** Beginner baseline — start with structured daily Python and logic practice.
 
 ---
 
 ## 2. Recorded Baseline Scores
 
-> Run `python assessment/baseline_assessment.py` (or submit your answers to Q1–Q15) to populate this table with verified scores.
-
 | Section | Topic | Score | Max | Percentage | Status |
 |---|---|---:|---:|---:|---|
-| A | Python Programming Basics | `[Pending]` | 3 | `[Pending]` | Not yet attempted |
-| B | Variables and Data Types | `[Pending]` | 3 | `[Pending]` | Not yet attempted |
-| C | Conditions and Loops | `[Pending]` | 3 | `[Pending]` | Not yet attempted |
-| D | Logical Thinking | `[Pending]` | 3 | `[Pending]` | Not yet attempted |
-| E | Basic Data Literacy & Datasets | `[Pending]` | 3 | `[Pending]` | Not yet attempted |
-| **Total** | | **`[Pending]`** | **15** | **`[Pending]`** | **Pending** |
+| A | Python Programming Basics | 3 | 3 | 100.0% | Completed |
+| B | Variables and Data Types | 3 | 3 | 100.0% | Completed |
+| C | Conditions and Loops | 2 | 3 | 66.7% | Completed |
+| D | Logical Thinking | 3 | 3 | 100.0% | Completed |
+| E | Basic Data Literacy & Datasets | 3 | 3 | 100.0% | Completed |
+| **Total** | | **14** | **15** | **93.3%** | **Strong baseline readiness** |
 
 ---
 
-## 3. Initial Knowledge & Self-Assessment
+## 3. Question-Level Response Review
 
-*(To be completed by the student — rate 1 = Beginner to 5 = Confident)*
-
-| Skill Area | Self-Rating (1–5) | Notes / Prior Exposure |
-|---|---|---|
-| Python syntax & running scripts | `[ ] / 5` | `[Add honest note]` |
-| Variables, data types & casting | `[ ] / 5` | `[Add honest note]` |
-| Conditionals (`if`/`elif`/`else`) | `[ ] / 5` | `[Add honest note]` |
-| Loops (`for`, `while`) | `[ ] / 5` | `[Add honest note]` |
-| Logical & algorithmic thinking | `[ ] / 5` | `[Add honest note]` |
-| Understanding datasets (CSV, rows, columns, missing values) | `[ ] / 5` | `[Add honest note]` |
-| Git & GitHub basics | `[ ] / 5` | `[Add honest note]` |
+| Q | Section | Your Answer | Correct Answer | Result | Review Note |
+|---|---|---:|---:|---|---|
+| Q1 | Python Programming Basics | B | B | Correct | `print()` displays output in Python. |
+| Q2 | Python Programming Basics | B | B | Correct | `10 // 3` performs floor division → `3`. |
+| Q3 | Python Programming Basics | C | C | Correct | `#` starts a single-line comment. |
+| Q4 | Variables and Data Types | B | B | Correct | `3.14` is a `float`. |
+| Q5 | Variables and Data Types | C | C | Correct | `input()` always returns `str`. |
+| Q6 | Variables and Data Types | C | C | Correct | `total_marks` is a valid identifier. |
+| Q7 | Conditions and Loops | C | B | **Missed** | `range(1, 5)` yields `1, 2, 3, 4` (4 times) — the stop value `5` is excluded. |
+| Q8 | Conditions and Loops | A | A | Correct | Both conditions are True, so branch `A` runs. |
+| Q9 | Conditions and Loops | B | B | Correct | `break` exits the loop immediately. |
+| Q10 | Logical Thinking | B | B | Correct | Differences `+4, +6, +8, +10, +12` → `42`. |
+| Q11 | Logical Thinking | B | B | Correct | Initializing to `nums[0]` handles all-negative lists too. |
+| Q12 | Logical Thinking | B | B | Correct | Odd numbers in `1..5` are `1, 3, 5` → sum is `9`. |
+| Q13 | Basic Data Literacy & Datasets | B | B | Correct | Each row is one individual observation/record. |
+| Q14 | Basic Data Literacy & Datasets | B | B | Correct | Blank entries in a column are missing values. |
+| Q15 | Basic Data Literacy & Datasets | B | B | Correct | The column being predicted is the target/label variable. |
 
 ---
 
 ## 4. Strengths
 
-- `[To be populated directly from actual Section A–E scores once assessment is completed]`
+- **Python Programming Basics (3/3 — 100%):** Clear grasp of output, floor division, and comments.
+- **Variables and Data Types (3/3 — 100%):** Strong understanding of types, `input()` return type, and naming rules.
+- **Logical Thinking (3/3 — 100%):** Accurate pattern recognition and loop-trace reasoning.
+- **Basic Data Literacy & Datasets (3/3 — 100%):** Correctly identified rows, missing values, and target/label variables.
 
 ## 5. Areas for Improvement
 
-- `[To be populated directly from missed questions / lower-scoring sections once assessment is completed]`
+- **Conditions and Loops — `range()` stop boundary (Q7):** Remember that Python's `range(start, stop)` **excludes** the `stop` value, so `range(1, 5)` loops over `1, 2, 3, 4` (4 iterations, not 5). Practice quick loop-count traces before moving to Week 2 dataset iteration.
 
 ## 6. Week 1 Practice Exercise Verification
 
-See `assessment/python_exercises.py` (Days 3–4 optional guidance) covering variables, data types, input/output, and 5 conditional/loop exercises. Actual execution output is saved in `screenshots/`.
+`assessment/python_exercises.py` (Days 3–4 optional guidance) executed cleanly with **8/8 automated self-checks passed** (variables/data types demo + 5 conditional/loop exercises). Genuine output screenshots are saved in `screenshots/`.
 
-## 7. Next Week's Focus (Based on Baseline)
+## 7. Next Week's Focus (Week 2 — Preview Only)
 
-Week 2 mandatory task: **Submit a cleaned dataset with a short README** (using lists, dictionaries, tuples, functions, CSV reading, and identifying missing/duplicate/inconsistent values). Specific revision items will be finalized after the genuine baseline score is recorded.
+Week 2 mandatory task (handbook p. 63): **Submit a cleaned dataset with a short README** (lists, dictionaries, tuples, functions, reading CSVs, and handling missing/duplicate/inconsistent values).

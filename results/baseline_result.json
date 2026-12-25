@@ -1,0 +1,163 @@
+{
+  "challenge": "#62 \u2013 ML Summer School 2026 (Amazon)",
+  "domain": "Domain 1 \u2013 AI & Data Intelligence",
+  "student_name": "Prasanna M S",
+  "timestamp": "2026-12-25T21:19:59",
+  "total_score": 14,
+  "max_score": 15,
+  "percentage": 93.3,
+  "readiness_level": "Strong baseline readiness",
+  "section_scores": {
+    "Python Programming Basics": {
+      "score": 3,
+      "max": 3
+    },
+    "Variables and Data Types": {
+      "score": 3,
+      "max": 3
+    },
+    "Conditions and Loops": {
+      "score": 2,
+      "max": 3
+    },
+    "Logical Thinking": {
+      "score": 3,
+      "max": 3
+    },
+    "Basic Data Literacy & Datasets": {
+      "score": 3,
+      "max": 3
+    }
+  },
+  "strengths": [
+    "Python Programming Basics",
+    "Variables and Data Types",
+    "Logical Thinking",
+    "Basic Data Literacy & Datasets"
+  ],
+  "areas_for_improvement": [
+    "Conditions and Loops"
+  ],
+  "responses": [
+    {
+      "id": "Q1",
+      "section": "Python Programming Basics",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "print() is Python's built-in function for standard output."
+    },
+    {
+      "id": "Q2",
+      "section": "Python Programming Basics",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "The // operator performs floor (integer) division."
+    },
+    {
+      "id": "Q3",
+      "section": "Python Programming Basics",
+      "user_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "explanation": "Python uses the # symbol for single-line comments."
+    },
+    {
+      "id": "Q4",
+      "section": "Variables and Data Types",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Decimal numbers are stored as float objects in Python."
+    },
+    {
+      "id": "Q5",
+      "section": "Variables and Data Types",
+      "user_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "explanation": "input() always returns a string (str); cast with int() or float() for math."
+    },
+    {
+      "id": "Q6",
+      "section": "Variables and Data Types",
+      "user_answer": "C",
+      "correct_answer": "C",
+      "is_correct": true,
+      "explanation": "Variable names cannot start with digits, contain hyphens, or be reserved keywords."
+    },
+    {
+      "id": "Q7",
+      "section": "Conditions and Loops",
+      "user_answer": "C",
+      "correct_answer": "B",
+      "is_correct": false,
+      "explanation": "range(1, 5) yields 1, 2, 3, 4 (stop value 5 is excluded)."
+    },
+    {
+      "id": "Q8",
+      "section": "Conditions and Loops",
+      "user_answer": "A",
+      "correct_answer": "A",
+      "is_correct": true,
+      "explanation": "Both x % 2 == 0 and x > 10 are True, so only the first branch executes."
+    },
+    {
+      "id": "Q9",
+      "section": "Conditions and Loops",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "break immediately terminates the enclosing loop."
+    },
+    {
+      "id": "Q10",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Differences increase by 2 (+4, +6, +8, +10, +12 -> 42); also n*(n+1) for n=6."
+    },
+    {
+      "id": "Q11",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Initializing to nums[0] works correctly even when all numbers are negative."
+    },
+    {
+      "id": "Q12",
+      "section": "Logical Thinking",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Odd numbers in 1..5 are 1, 3, 5; their sum is 9."
+    },
+    {
+      "id": "Q13",
+      "section": "Basic Data Literacy & Datasets",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "In tidy tabular data, rows are observations/records and columns are features."
+    },
+    {
+      "id": "Q14",
+      "section": "Basic Data Literacy & Datasets",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "Blank or null entries in a column are missing values."
+    },
+    {
+      "id": "Q15",
+      "section": "Basic Data Literacy & Datasets",
+      "user_answer": "B",
+      "correct_answer": "B",
+      "is_correct": true,
+      "explanation": "The value a model tries to predict is the target (or label) variable."
+    }
+  ]
+}
