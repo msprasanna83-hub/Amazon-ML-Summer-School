@@ -1,0 +1,14 @@
+{
+  "challenge": "#62 – ML Summer School 2026 (Amazon)",
+  "domain": "Domain 1 – AI & Data Intelligence",
+  "status": "PENDING_STUDENT_COMPLETION",
+  "note": "Run `python assessment/baseline_assessment.py` to generate genuine results/baseline_result.json. Do not invent scores.",
+  "max_score": 15,
+  "sections": [
+    "Python Programming Basics",
+    "Variables and Data Types",
+    "Conditions and Loops",
+    "Logical Thinking",
+    "Basic Data Literacy & Datasets"
+  ]
+}
