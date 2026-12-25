@@ -40,7 +40,7 @@ Amazon-ML-Summer-School/
 - [x] Verify Python and Git environment locally
 - [x] Student completed baseline assessment (`14/15 — 93.3%`, saved in `results/baseline_result.json`)
 - [x] Recorded genuine baseline scores in `baseline_results.md`
-- [ ] Sync local Week 1 files with existing GitHub repo `Amazon-ML-Summer-School` and attach live browser screenshot
+- [x] Synced local Week 1 files with GitHub repo `Amazon-ML-Summer-School` (preserving remote commit `67cbede`)
 
 ## How to Run
 
@@ -58,14 +58,14 @@ This runs 5 conditional/loop exercises plus variable/data-type demonstrations an
 
 ## Environment Details
 
-- **Python:** Verified locally (see `screenshots/` for actual version output)
-- **Git:** Verified locally (see `screenshots/` for actual version output)
+- **Python:** Verified locally (`3.14.7`) — see `screenshots/` for actual version output
+- **Git:** Verified locally (`2.53.0.windows.1`) — see `screenshots/` for actual version output
 - **Jupyter:** To be confirmed / installed if needed in Week 2
 
 ## GitHub Publication Status
 
-- **Status:** Prepared locally (Git initialized). Not yet published to GitHub.
-- **Target Repository URL:** `https://github.com/msprasanna83-hub/Amazon-ML-Summer-School` *(update status once published)*
+- **Status:** Published on GitHub (`main` branch, preserving initial commit `67cbede`)
+- **Repository URL:** https://github.com/msprasanna83-hub/Amazon-ML-Summer-School
 
 ## Academic Integrity Note
 
